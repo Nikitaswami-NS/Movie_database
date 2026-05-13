@@ -1,12 +1,3 @@
-Develop an application based on video-on-demand websites that provides an extensive database of available content. It should consist of various pages and a global navbar.
-
-- Popular Movies Page (Home Page)
-- Top Rated Movies Page
-- Upcoming Movies Page
-- Single Movie Details Page
-- Searched Movies Page
-
-<br/>
 ### List of Features
 
 #### Global Navbar:
@@ -54,22 +45,6 @@ Develop an application based on video-on-demand websites that provides an extens
 - Initially, users should be able to see the Popular Page (Home Page) upon accessing the website.
 - Each page corresponds to a different route.
 
-### Instructions:
-
-- Upload the project on Codesandbox (https://codesandbox.io/) and submit it using the code sandbox link. This is mandatory, without this, the submission will not be accepted.
-- The project must be responsive with decent CSS.
-- It is not necessary that the colors should match the images above. Use your imagination and try to make it as you like.
-- Pagination is required.
-- If you are a candidate with more than 6 months of experience then using Redux for state management purposes is a MUST.
-- If you are a fresher then can directly do API calls in the components themselves.
-- Make sure the components are reusable wherever possible.
-
-### API Details:
-
-- You should generate your own `API_KEY` by visiting https://www.themoviedb.org/documentation/api
-
-- Follow the below reference to build an image URL [https://developer.themoviedb.org/docs/image-basics](https://developer.themoviedb.org/docs/image-basics)
-
 ### APIs
 
 - Get popular Movies:
@@ -109,17 +84,7 @@ https://api.themoviedb.org/3/search/movie?api_key=${API_KEY}&language=en-US&quer
 ```
 
 <br/>
-**Note:** Make sure to replace `${API_KEY}`, `${MOVIE_ID}` and `${MOVIE_NAME}` with actual values when using these APIs.
-
-<br/>
-#### Submission Form:
-
-<center>Click the below button and submit your code sandbox link</center>
-<br>
-<a target=_blank_ href="https://forms.ccbp.in/project-submission-form-project2">
-  <center><button style="color: #fff; border: none; cursor: pointer; width: 218px; height: 34px; background-color: rgb(22, 101, 216); border-radius: 5.4px; box-shadow: rgb(0 0 0 / 36%) 0px 2px 4px 0px;font-family: Inter;font-size: 14px;color: rgb(255, 255, 255);font-weight: 500;letter-spacing: 0.5px;text-transform: uppercase;">
-    SUBMIT
-  </button>
+**Note:** Make sure to replace `${API_KEY}`, `${MOVIE_ID}` and `${MOVIE_NAME}` with values when using these APIs.
   </center>
 </a>
 
